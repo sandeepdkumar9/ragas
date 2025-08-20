@@ -6,7 +6,7 @@ from google import genai
 # Initialize Gemini Pro
 #genai.configure(api_key="AIzaSyBiPmdLNLHzw24OHGLBAhOsvk5QJ3vsEDQ")
 #model = genai.GenerativeModel('gemini-2.0-flash')
-client = genai.Client(api_key="AIzaSyBiPmdLNLHzw24OHGLBAhOsvk5QJ3vsEDQ")
+client = genai.Client(api_key="xxxxxxxx")
 
 
 # Sample data for RAG evaluation
